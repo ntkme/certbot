@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:3.24.4
+FROM docker.io/library/alpine:3.25.0
 
 RUN apk add --no-cache certbot docker-py openssh-client
 
